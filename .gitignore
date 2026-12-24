@@ -1,3 +1,6 @@
 *.amf
 *.dep
 CAD/json/*.json
+
+# Outputs of processor3D
+/CAD/3mf/
